@@ -16,17 +16,39 @@ BI-аналитик, интересующийся инженерией данн�
 
 ## 🛠 Технологический стек
 
-**Языки:** Python, SQL
+### Languages & Databases
 
-**Базы данных:** PostgreSQL, ClickHouse, DuckDB, SQLite
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**Data Engineering:** Dagster, dbt, Pandas, Parquet
+### Data Engineering & BI
 
-**Business Intelligence:** Apache Superset, Metabase, DataLens
+![Dagster](https://img.shields.io/badge/Dagster-6544D8?style=for-the-badge&logo=dagster&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Superset](https://img.shields.io/badge/Apache_Superset-20A6C9?style=for-the-badge&logo=apachesuperset&logoColor=white)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
+![DataLens](https://img.shields.io/badge/DataLens-536DFE?style=for-the-badge)
 
-**AI & LLM:** Ollama, PydanticAI, MCP, AI Agents
+### AI & Automation
 
-**Backend & Infrastructure:** FastAPI, Docker, Linux, Git, n8n
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![PydanticAI](https://img.shields.io/badge/PydanticAI-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-333333?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-545B78?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+### Backend & Infrastructure
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white)
 
 ## 🔬 Над чем работаю
 
