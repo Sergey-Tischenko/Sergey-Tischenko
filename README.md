@@ -1,7 +1,7 @@
 <div id="header" align="center">
   <img src="https://media.giphy.com/media/LWJ7cKyiWPCnVyuAhT/giphy.gif" width="200"/>
 </div>
-# Привет! Я Сергей 👋
+#Привет! Я Сергей 👋
 
 BI-аналитик, интересующийся инженерией данных, автоматизацией и искусственным интеллектом.
 
