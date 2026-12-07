@@ -50,4 +50,8 @@ BI-аналитик, интересующийся инженерией данн�
 
 Открыт к интересным проектам и предложениям в области Data Engineering, BI, AI Engineering и автоматизации.
 
-[Telegram](https://t.me/moments_of_1ife)
+<div id="socials" align="center">
+  <a href="https://t.me/moments_of_1ife">
+    <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
+  </a>
+</div>
